@@ -9,6 +9,8 @@
 
 ![สอน forex](http://bestforextrading.systems/wp-content/uploads/2015/11/best-forex-trading-systems-jarratt-e1458606711991-1024x542.png)
 
+ที่มา : http://bestforextrading.systems/wp-content/uploads/2015/11/best-forex-trading-systems-jarratt-e1458606711991-1024x542.png
+
 ประเภทของการศึกษานี้เป็นจริงมากขึ้นและสามารถช่วยให้คุณได้เรียนรู้แง่มุมต่าง ๆ ของตลาดนี้ในลักษณะที่ง่าย แต่มีประสิทธิภาพ
 
 การควบคุมความเสี่ยงควรจะเป็นด้านหนึ่งของโปรแกรมการฝึกอบรม ผู้ค้าส่วนใหญ่ที่ลงทุนในตลาดนี้ไม่ได้ตระหนักถึงระดับความเสี่ยงที่พวกเขาสามารถจ่ายได้
